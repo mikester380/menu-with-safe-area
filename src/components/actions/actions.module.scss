@@ -1,0 +1,87 @@
+.actions {
+  background-color: #fff;
+  padding: 8px;
+  box-shadow: 0px 0px 1px 1px #e5e7eb;
+  display: grid;
+  border-radius: 14px;
+}
+
+.action {
+  padding: 14px;
+  line-height: 1;
+  font-weight: 500;
+  color: #162456;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: white;
+  font-family: inherit;
+  text-align: left;
+  font-size: 1.125rem;
+
+  &:hover {
+    background-color: #cbd0f5;
+  }
+
+  &.actionWithIcon,
+  &.actionWithCmd {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    svg {
+      color: #8b96a7;
+    }
+  }
+
+  &.actionWithIcon {
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  &.actionWithCmd {
+    span {
+      font-size: 0.875rem;
+      display: flex;
+      align-items: center;
+      line-height: 1;
+      color: #8b96a7;
+
+      svg {
+        width: 14px;
+        height: 14px;
+      }
+    }
+  }
+
+  &.actionWithSubmenu {
+    &:hover,
+    &[data-opened="true"] {
+      background-color: #e4e7fb;
+    }
+  }
+
+  &.dangerousAction {
+    color: #e84567;
+
+    &:hover {
+      background-color: #fde9ec;
+    }
+  }
+}
+
+.divider {
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 6px 0;
+}
+
+.menu {
+  width: 260px;
+}
+
+.submenu {
+  width: 200px;
+}
